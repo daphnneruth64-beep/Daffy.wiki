@@ -1,0 +1,1 @@
+Welcome to the Daffy wiki! This day is beautiful. It's raining and I'm not upset today. The enemy would love for me to be upset and angry over matters that hold no weight in my headspace. I'm good today.
